@@ -29,6 +29,8 @@ ALLOWED_HOSTS = ['instagram-5z7s.onrender.com', 'localhost', '127.0.0.1', '*']
 # Application definition
 INSTALLED_APPS = [
     'channels',
+
+    # Default Django apps
     'django.contrib.admin',
     'django.contrib.auth',
     'django.contrib.contenttypes',
@@ -36,20 +38,21 @@ INSTALLED_APPS = [
     'django.contrib.messages',
     'django.contrib.staticfiles',
 
-    # Your apps
-    'post',
+    # Third-party apps
     'crispy_forms',
     'crispy_bootstrap5',
+    'widget_tweaks',
+    'cloudinary',
+    'cloudinary_storage',
+    'rest_framework',
+
+    # Your apps
+    'post',
     'authy',
     'comment',
     'directs',
     'notification',
-    'widget_tweaks',
-    'cloudinary_storage',
-    'cloudinary',
     'storyapp',
-    'rest_framework',
-
 ]
 
 MIDDLEWARE = [
@@ -64,6 +67,7 @@ MIDDLEWARE = [
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
     
 ]
+
 
 ROOT_URLCONF = 'Django_Instagram.urls'
 
